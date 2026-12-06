@@ -1,0 +1,159 @@
+# =============================================================================
+# Course material (copyrighted by UNIR, kept local only - never publish)
+# =============================================================================
+materials/
+
+# =============================================================================
+# AI assistants / coding agents
+# =============================================================================
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+.agents/
+.cursor/
+.cursorrules
+.codex/
+.gemini/
+GEMINI.md
+.aider*
+.continue/
+.windsurf/
+.windsurfrules
+.clinerules
+.roo/
+.github/copilot-instructions.md
+
+# =============================================================================
+# Secrets & credentials
+# =============================================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+id_rsa*
+id_ed25519*
+*.ppk
+.aws/
+credentials
+secrets.*
+*.secret
+kubeconfig
+*.kubeconfig
+
+# =============================================================================
+# OS
+# =============================================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*~
+.directory
+
+# =============================================================================
+# Editors / IDEs
+# =============================================================================
+.idea/
+*.iml
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+*.swp
+*.swo
+*.code-workspace
+.history/
+
+# Office lock files
+~$*
+
+# =============================================================================
+# Python (pytest, coverage, flake8, bandit...)
+# =============================================================================
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+result*.xml
+flake8.out
+bandit.out
+
+# =============================================================================
+# Java / Jenkins / tooling binaries (WireMock, JMeter, agent.jar...)
+# =============================================================================
+*.class
+*.jar
+*.war
+target/
+*.jtl
+jmeter.log
+
+# =============================================================================
+# Node
+# =============================================================================
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# =============================================================================
+# AWS SAM / CloudFormation
+# =============================================================================
+.aws-sam/
+packaged*.yaml
+
+# =============================================================================
+# Terraform (keep .terraform.lock.hcl versioned)
+# =============================================================================
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+!*.example.tfvars
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+*.tfplan
+
+# =============================================================================
+# Ansible / Vagrant / Packer
+# =============================================================================
+*.retry
+.vagrant/
+packer_cache/
+*.box
+
+# =============================================================================
+# Logs & temp
+# =============================================================================
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
