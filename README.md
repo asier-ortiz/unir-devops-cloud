@@ -24,7 +24,7 @@ Some exercises require their own repository (Jenkins pipelines bound to specific
 
 | Exercise | Description | Repository | Status |
 | -------- | ----------- | ---------- | ------ |
-| CP1 · Optional 1 | Jenkins CI pipeline, distributed agents, new microservices, pipeline reliability | — | 🔜 |
+| CP1 · Optional 1 | Jenkins CI pipeline, distributed agents, new microservices, pipeline reliability | [unir-cp1-optional1](https://github.com/asier-ortiz/unir-cp1-optional1) | 🚧 |
 | CP1 · A | Full CI pipeline: unit, integration, coverage, static analysis, security & performance tests | — | 🔜 |
 | CP1 · Optional 2 | AWS infrastructure and serverless stack for a To-Do REST API | — | 🔜 |
 | CP1 · B | Full CI/CD on AWS with SAM, Lambda, API Gateway & DynamoDB | — | 🔜 |
