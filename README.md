@@ -29,6 +29,14 @@ Some exercises require their own repository (Jenkins pipelines bound to specific
 | CP1 · Optional 2 | AWS infrastructure and serverless stack for a To-Do REST API | — | 🔜 |
 | CP1 · B | Full CI/CD on AWS with SAM, Lambda, API Gateway & DynamoDB | — | 🔜 |
 
+## Local lab
+
+Docker setups to run the exercise tooling locally without installing it on the host.
+
+| Lab | Description |
+| --- | ----------- |
+| [Jenkins](lab/jenkins) | Jenkins LTS controller with Python (pytest, flask) and WireMock |
+
 ## Tech stack
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)

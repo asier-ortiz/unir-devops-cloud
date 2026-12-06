@@ -1,0 +1,29 @@
+# Local Jenkins lab for the CP1 exercises.
+# Plugins are left to the setup wizard ("Install suggested plugins") so the
+# setup stays as close as possible to the one used in class.
+
+# Explicit project name: by default Compose uses the folder name ("jenkins"),
+# which is too generic and clashes with any other Jenkins project on the machine.
+name: unir-jenkins
+
+services:
+  jenkins:
+    build: .
+    image: unir-jenkins:lts-jdk21
+    container_name: unir-jenkins
+    ports:
+      - "8080:8080"   # Jenkins web UI
+      # Only for checking the services by hand from the browser. Flask runs on
+      # 5000 inside the container, but on the Mac that port belongs to AirPlay.
+      - "5050:5000"   # Flask
+      - "9090:9090"   # WireMock
+    environment:
+      TZ: Europe/Madrid   # so build logs show local time
+    volumes:
+      # Jenkins config, plugins, jobs and builds survive container rebuilds.
+      # `docker compose down -v` wipes it and starts from scratch.
+      - jenkins_home:/var/jenkins_home
+    restart: unless-stopped
+
+volumes:
+  jenkins_home:
